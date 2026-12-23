@@ -41,5 +41,5 @@ Hay otras dos variantes de StarCode en la misma carpeta.
 
 ## Relacionados
 
-- Otras salas de inglés: `Epic-Ingles-Spatial` (privado), `Spatial-Ingles-2` (privado), `Ingles-4-New` (privado), `Ingles-Epic-8` (privado).
-- Versiones en Unity 6: ramas `Ingles/…` de `Epic-Repository` (privado).
+- Otras salas de inglés: [Epic-Ingles-Spatial](https://github.com/Epic-Wonder-Lab/Epic-Ingles-Spatial) (privado), [Spatial-Ingles-2](https://github.com/Epic-Wonder-Lab/Spatial-Ingles-2) (privado), [Ingles-4-New](https://github.com/Epic-Wonder-Lab/Ingles-4-New) (privado), [Ingles-Epic-8](https://github.com/Epic-Wonder-Lab/Ingles-Epic-8) (privado).
+- Versiones en Unity 6: ramas `Ingles/…` de [Epic-Repository](https://github.com/Epic-Wonder-Lab/Epic-Repository) (privado).
